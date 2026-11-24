@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+      bottle       1.00      1.00      1.00         1
+         box       1.00      1.00      1.00         1
+     capsule       1.00      1.00      1.00         1
+ oval_tablet       1.00      1.00      1.00         1
+round_tablet       1.00      1.00      1.00         1
+       strip       1.00      1.00      1.00         1
+
+    accuracy                           1.00         6
+   macro avg       1.00      1.00      1.00         6
+weighted avg       1.00      1.00      1.00         6

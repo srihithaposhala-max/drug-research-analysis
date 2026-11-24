@@ -1,0 +1,7 @@
+,bottle,box,capsule,oval_tablet,round_tablet,strip
+bottle,1,0,0,0,0,0
+box,0,1,0,0,0,0
+capsule,0,0,1,0,0,0
+oval_tablet,0,0,0,1,0,0
+round_tablet,0,0,0,0,1,0
+strip,0,0,0,0,0,1
