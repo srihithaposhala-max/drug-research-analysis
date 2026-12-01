@@ -1,0 +1,5 @@
+Description,Value
+Number of observations,300
+Number of numerical features,8
+Feature columns,Feature_1 to Feature_8
+Target label column,Not present in the inspected feature dataframe

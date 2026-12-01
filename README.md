@@ -1,114 +1,141 @@
-
-# Drug Detection and Medicine Information Research
-
-## Project Description
-A research project focused on evaluating
-image-based medicine identification using
-machine learning and image processing.
-
-## Technologies
-- Python 3.12
-- OpenCV
-- NumPy
-- Pandas
-- Scikit-learn
-- Jupyter Notebook
-
-## Project Structure
-- data/raw: Original dataset
-- data/interim: Intermediate data
-- data/processed: Cleaned data
-- notebooks: Research notebooks
-- src: Python source code
-- tests: Automated tests
-- reports: Research reports
-
-## Environment Setup
-Create virtual environment:
-python -m venv .venv
-
-Activate environment:
-.venv\Scripts\activate.bat
-
-Install dependencies:
-pip install -r requirements.txt
-
-## Research Documents
-- research_question.md
-- preregistration.md
-# Synthetic Image Classification Research
+# Drug Detection and Medicine Information: A Data Science Research Analysis
 
 ## Project Overview
 
-This project implements a reproducible synthetic image-classification pipeline using Python and machine-learning techniques.
+This project presents a data science research analysis focused on image preprocessing, machine learning classification, statistical analysis, dimensionality reduction, clustering, and time-series forecasting.
+
+The study explores how machine learning techniques can distinguish predefined visual categories using a synthetic image dataset. It also includes separate numerical data analysis and an exploratory ARIMA forecasting experiment.
+
+**Note:** This is an academic research prototype. The experiments do not establish real-world medicine identification accuracy or provide clinically validated medical recommendations.
+
+## Research Objectives
+
+- Explore image preprocessing techniques.
+- Apply machine learning classification to predefined image categories.
+- Evaluate classification performance using precision, recall, F1-score, and a confusion matrix.
+- Perform statistical analysis on numerical data.
+- Apply Principal Component Analysis (PCA) for dimensionality reduction.
+- Explore clustering techniques.
+- Conduct an exploratory time-series forecasting experiment using ARIMA.
 
 ## Technologies Used
 
-- Python 3.12
+- Python
 - NumPy
 - Pandas
 - OpenCV
-- Pillow
+- Matplotlib
+- Seaborn
 - Scikit-learn
-- Pytest
+- Statsmodels
 - Joblib
+- Jupyter Notebook
+- Pytest
 
-## Dataset
+*Retain only the libraries and tools actually used in your implementation.*
 
-The project contains 30 synthetic images representing six visual categories.
+## Project Structure
 
-## Algorithm
-
-Support Vector Machine (SVM).
-
-## Evaluation
-
-Accuracy, precision, recall, F1-score and confusion matrix.
-
-## How to Run
-
-Activate the virtual environment and install dependencies:
-
-```bash
-python -m pip install -r requirements.txt
+```text
+Drug_Research_Submission/
+│
+├── data/
+│   ├── raw/
+│   ├── interim/
+│   └── processed/
+│
+├── notebooks/
+│   ├── advanced_statistical_analysis.ipynb
+│   ├── dimensionality_reduction_clustering.ipynb
+│   └── time_series_forecasting_arima.ipynb
+│
+├── reports/
+│   ├── figures/
+│   ├── tables/
+│   ├── results/
+│   ├── models/
+│   ├── final_research_report.md
+│   └── data_science_research_report.pdf
+│
+├── src/
+├── tests/
+├── preregistration.md
+├── research_question.md
+├── pipeline_test_results.md
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
 
-Generate the synthetic dataset:
+## Methodology
 
-```bash
-python src/generate_dataset.py
-```
+The research follows these stages:
 
-Prepare the dataset:
+1. Dataset preparation and image preprocessing.
+2. Feature extraction and machine learning classification.
+3. Model evaluation using classification metrics.
+4. Statistical analysis of numerical data.
+5. Dimensionality reduction using PCA.
+6. Clustering analysis.
+7. Exploratory ARIMA-based time-series forecasting.
 
-```bash
-python src/prepare_dataset.py
-```
+## Experimental Results
 
-Preprocess the images:
+The classification experiment evaluated six predefined image categories:
 
-```bash
-python src/preprocess_dataset.py
-```
+- Bottle
+- Box
+- Capsule
+- Oval tablet
+- Round tablet
+- Strip
 
-Train the model:
+The saved classification report records precision, recall, and F1-score of 1.00 for each category, with one test sample per category (six samples in total).
 
-```bash
-python src/train_model.py
-```
+These preliminary results should not be interpreted as evidence of reliable real-world performance.
 
-Evaluate the model:
+Separate experiments cover statistical analysis, PCA, clustering, and ARIMA forecasting.
 
-```bash
-python src/evaluate_model.py
-```
+## Testing
 
-Run automated tests:
+The project includes automated tests for:
 
-```bash
-python -m pytest -v
-```
+- Synthetic image generation.
+- Image loading and preprocessing.
+- Invalid image path handling.
 
-## Research Limitation
+Test results are documented in the project files.
 
-The project uses synthetic illustrations and does not identify real medicines or provide medical recommendations.
+## Research Report
+
+The complete research report is available at:
+
+`reports/data_science_research_report.pdf`
+
+## Limitations
+
+- The image experiments use synthetic data.
+- The classification test set is very small.
+- The numerical dataset and image classification dataset are separate experiments.
+- The numerical feature dataset does not contain a target-label column.
+- ARIMA forecasting is exploratory and separate from image classification.
+- The system has not been clinically validated for medicine identification or medical decision-making.
+
+## Future Scope
+
+- Evaluate the approach using larger, real-world, properly labelled image datasets.
+- Improve model validation using independent test data.
+- Explore additional image-processing and classification methods.
+- Extend statistical analysis with suitable labelled datasets.
+- Evaluate forecasting models using appropriate error metrics.
+- Investigate verified medicine-information sources for future research.
+
+## Author
+
+**Name:** [Enter Your Name]  
+**Department:** Information Technology  
+**Project Type:** Data Science Research Analysis
+
+## License
+
+This project is intended for academic and research purposes.

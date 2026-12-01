@@ -1,0 +1,9 @@
+Class,Precision,Recall,F1-Score,Support
+bottle,1,1,1,1
+box,1,1,1,1
+capsule,1,1,1,1
+oval_tablet,1,1,1,1
+round_tablet,1,1,1,1
+strip,1,1,1,1
+macro avg,1,1,1,6
+weighted avg,1,1,1,6

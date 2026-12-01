@@ -1,0 +1,4 @@
+Test Case,Purpose,Result
+test_synthetic_images_created,Checks synthetic image creation,PASSED
+test_image_loading_and_preprocessing,Checks image loading and preprocessing,PASSED
+test_invalid_image_path,Checks handling of an invalid image path,PASSED
